@@ -2,6 +2,7 @@
 - It integrates a Linux Shellbots OS (based on Ubuntu) and a framework written in Python to accelerate the creation of your AI services.
 - OS runs on Virtual machines, PC, Mac Intel and Mx Chip, Cloud (Azure, AWS, Google) or on devices such as Nvidia Jetson Orin, Raspberry PI 4/5 with Hat+ for example.
 - Shellbots also integrates most AI engines on the market, including LLM engines, ML engines and interfaces, and integrates Nvidia solution accelerators to create any type of AI project.
+- Shellbots also lists all the AIs on the web market and manages API keys.
 
 This is Boot Sequence demo of Shellbots. https://youtu.be/xciE-CcMzPQ?si=9n3atFuhnO8RV2dK
 
