@@ -1,1 +1,2 @@
-a débuter
+- **Core system**
+  - Linux Engine optimized for AI, based on Ubuntu engine
